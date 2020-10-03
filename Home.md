@@ -1,0 +1,1 @@
+Docs available here: https://tylerrichey.github.io/feedparsercore/docs/index.html
